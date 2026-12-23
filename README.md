@@ -2,7 +2,7 @@
 
 * **Université :** Université de Nouakchott Al Aasriya — Master Intelligence Artificielle (NLPCV)
 * **Module :** Module 1 — TP0
-* **Étudiante :** Khadijetou Nouredine Sow
+* **Étudiante :** Khadijetou Nouredine Sow C17879
 
 ---
 
